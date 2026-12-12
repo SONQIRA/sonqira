@@ -8,6 +8,8 @@
 </picture>
 </a>
 
+<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/badges/coming-soon-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/badges/coming-soon-light.svg">
@@ -18,58 +20,97 @@
   <img alt="Proprietary software" height="32" src="assets/badges/proprietary-dark.svg">
 </picture>
 
-[**Website**](https://sonqira.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**Roadmap**](ROADMAP.md) &nbsp;&nbsp;·&nbsp;&nbsp; [**Support**](SUPPORT.md)
+<br>
+
+[**Website**](https://sonqira.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**Roadmap**](ROADMAP.md) &nbsp;&nbsp;·&nbsp;&nbsp; [**Support**](SUPPORT.md) &nbsp;&nbsp;·&nbsp;&nbsp; [**Security**](SECURITY.md)
 
 </div>
 
-SONQIRA is an AI desktop assistant for Windows. It transcribes your meetings and lectures live and answers your questions about what was said.
+<br>
 
-### What it does
+> **SONQIRA is an AI meeting assistant for Windows.** It transcribes your meetings and lectures live and answers your questions about what was said.
+
+<br>
+
+<div align="center">
+
+## Four ways it listens, understands and answers
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/features/live-transcription-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/features/live-transcription-light.svg">
-  <img align="left" width="48" height="48" alt="" src="assets/features/live-transcription-dark.svg">
+  <img alt="Live transcription: an abstract violet waveform above transcript line placeholders." width="100%" src="assets/features/live-transcription-dark.svg">
 </picture>
-<b>Live transcription</b><br>
-Transcripts appear as the conversation happens, in Chinese, German and English.
-<br clear="left"><br>
+
+**Live transcription**<br>
+<sub>Transcripts appear as the conversation happens, in Chinese, German and English.</sub>
+
+</td>
+<td width="50%" valign="top" align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/features/answers-in-context-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/features/answers-in-context-light.svg">
-  <img align="left" width="48" height="48" alt="" src="assets/features/answers-in-context-dark.svg">
+  <img alt="Answers in context: abstract connected nodes converging on one highlighted point." width="100%" src="assets/features/answers-in-context-dark.svg">
 </picture>
-<b>Answers in context</b><br>
-Ask a question and get an answer grounded in what was said.
-<br clear="left"><br>
+
+**Answers in context**<br>
+<sub>Ask a question and get an answer grounded in what was said, not a generic reply.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/features/meetings-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/features/meetings-light.svg">
-  <img align="left" width="48" height="48" alt="" src="assets/features/meetings-dark.svg">
+  <img alt="Meetings: abstract overlapping circles representing participants." width="100%" src="assets/features/meetings-dark.svg">
 </picture>
-<b>Meetings</b><br>
-Stay in the discussion while SONQIRA keeps the record.
-<br clear="left"><br>
+
+**Meetings**<br>
+<sub>Stay in the discussion while SONQIRA keeps the record.</sub>
+
+</td>
+<td width="50%" valign="top" align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/features/lectures-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/features/lectures-light.svg">
-  <img align="left" width="48" height="48" alt="" src="assets/features/lectures-dark.svg">
+  <img alt="Lectures: abstract ascending rows with one highlighted line." width="100%" src="assets/features/lectures-dark.svg">
 </picture>
-<b>Lectures</b><br>
-Turn long sessions into transcripts you can ask questions about.
-<br clear="left">
 
-### Availability
+**Lectures**<br>
+<sub>Turn long sessions into transcripts you can ask questions about.</sub>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/branding/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/branding/divider-light.svg">
+  <img alt="" width="100%" src="assets/branding/divider-dark.svg">
+</picture>
+
+</div>
+
+## Availability
 
 SONQIRA is **coming soon** and has not been publicly released. There is nothing to download yet. Official information and downloads will be announced at [sonqira.com](https://sonqira.com).
 
-### Support and security
+## Support and security
 
-- Questions: [SUPPORT.md](SUPPORT.md) or [info@sonqira.com](mailto:info@sonqira.com).
-- Security reports: follow [SECURITY.md](SECURITY.md) and report privately. Never open a public issue for a vulnerability.
+- **Questions:** [SUPPORT.md](SUPPORT.md) or [info@sonqira.com](mailto:info@sonqira.com)
+- **Security reports:** follow [SECURITY.md](SECURITY.md) and report privately. Never open a public issue for a vulnerability.
 
 <div align="center">
 
