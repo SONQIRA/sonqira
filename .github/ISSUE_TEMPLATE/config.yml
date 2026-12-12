@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support
+    url: https://sonqira.com
+    about: Product help and general questions.
+  - name: Security report
+    url: https://github.com/SONQIRA/sonqira/blob/main/SECURITY.md
+    about: Please report security issues privately, never in a public issue.
