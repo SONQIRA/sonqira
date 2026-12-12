@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Support
-    url: https://sonqira.com
+    url: https://sonqira.com/contact
     about: Product help and general questions.
   - name: Security report
     url: https://github.com/SONQIRA/sonqira/blob/main/SECURITY.md

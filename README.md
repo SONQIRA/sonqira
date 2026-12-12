@@ -4,93 +4,81 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banners/hero-light.svg">
-  <img alt="SONQIRA. Real-time intelligence for every conversation. Coming soon." src="assets/banners/hero-dark.svg" width="100%">
+  <img alt="SONQIRA. Real-time intelligence for every conversation." width="100%" src="assets/banners/hero-dark.svg">
 </picture>
 </a>
 
-<br>
-
-<img alt="Status: Coming soon" src="assets/badges/coming-soon.svg" height="32">&nbsp;&nbsp;<img alt="Proprietary software" src="assets/badges/proprietary.svg" height="32">
-
-<br><br>
-
-[**sonqira.com**](https://sonqira.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**Support**](SUPPORT.md) &nbsp;&nbsp;·&nbsp;&nbsp; [**Roadmap**](ROADMAP.md) &nbsp;&nbsp;·&nbsp;&nbsp; [**Contact**](mailto:info@sonqira.com)
-
-</div>
-
-<br>
-
-## Your AI, right when you need it
-
-SONQIRA is an AI desktop assistant. It listens to your meetings and lectures, transcribes them in real time and answers the questions that actually matter to you.
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/waveform-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/animations/waveform-light.svg">
-  <img alt="" src="assets/animations/waveform-dark.svg" width="100%" height="120">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/badges/coming-soon-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/badges/coming-soon-light.svg">
+  <img alt="Status: Coming soon" height="32" src="assets/badges/coming-soon-dark.svg">
+</picture>&nbsp;&nbsp;<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/badges/proprietary-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/badges/proprietary-light.svg">
+  <img alt="Proprietary software" height="32" src="assets/badges/proprietary-dark.svg">
 </picture>
 
+[**Website**](https://sonqira.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**Roadmap**](ROADMAP.md) &nbsp;&nbsp;·&nbsp;&nbsp; [**Support**](SUPPORT.md)
+
 </div>
 
-<br>
+SONQIRA is an AI desktop assistant for Windows. It transcribes your meetings and lectures live and answers your questions about what was said.
 
-## What it does
+### What it does
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img alt="" src="assets/features/live-transcription.svg" width="48" height="48"><br>
-      <b>Live transcription</b><br>
-      Follow every conversation as it happens, with a transcript that keeps up in real time.
-    </td>
-    <td width="50%" valign="top">
-      <img alt="" src="assets/features/real-time-answers.svg" width="48" height="48"><br>
-      <b>Answers when you need them</b><br>
-      Ask a question mid-conversation and get an answer without losing the thread.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img alt="" src="assets/features/meetings.svg" width="48" height="48"><br>
-      <b>Built for meetings</b><br>
-      Stay present in the discussion while SONQIRA keeps track of what is said.
-    </td>
-    <td width="50%" valign="top">
-      <img alt="" src="assets/features/lectures.svg" width="48" height="48"><br>
-      <b>Built for lectures</b><br>
-      Capture long sessions and get clarity on the points that are hard to follow.
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/features/live-transcription-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/features/live-transcription-light.svg">
+  <img align="left" width="48" height="48" alt="" src="assets/features/live-transcription-dark.svg">
+</picture>
+<b>Live transcription</b><br>
+Transcripts appear as the conversation happens, in Chinese, German and English.
+<br clear="left"><br>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/features/answers-in-context-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/features/answers-in-context-light.svg">
+  <img align="left" width="48" height="48" alt="" src="assets/features/answers-in-context-dark.svg">
+</picture>
+<b>Answers in context</b><br>
+Ask a question and get an answer grounded in what was said.
+<br clear="left"><br>
 
-## Availability
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/features/meetings-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/features/meetings-light.svg">
+  <img align="left" width="48" height="48" alt="" src="assets/features/meetings-dark.svg">
+</picture>
+<b>Meetings</b><br>
+Stay in the discussion while SONQIRA keeps the record.
+<br clear="left"><br>
 
-SONQIRA is **coming soon** and has not been publicly released. There is nothing to download yet.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/features/lectures-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/features/lectures-light.svg">
+  <img align="left" width="48" height="48" alt="" src="assets/features/lectures-dark.svg">
+</picture>
+<b>Lectures</b><br>
+Turn long sessions into transcripts you can ask questions about.
+<br clear="left">
 
-When the first version is ready, official downloads will be published on this repository's [Releases](https://github.com/SONQIRA/sonqira/releases) page and at [sonqira.com](https://sonqira.com). Release notes will appear in the [changelog](CHANGELOG.md).
+### Availability
 
-<br>
+SONQIRA is **coming soon** and has not been publicly released. There is nothing to download yet. Official information and downloads will be announced at [sonqira.com](https://sonqira.com).
 
-## Support and security
+### Support and security
 
-- General questions: see [SUPPORT.md](SUPPORT.md) or write to [info@sonqira.com](mailto:info@sonqira.com).
-- Security reports: please follow [SECURITY.md](SECURITY.md) and report privately. Never open a public issue for a vulnerability.
-
-<br>
+- Questions: [SUPPORT.md](SUPPORT.md) or [info@sonqira.com](mailto:info@sonqira.com).
+- Security reports: follow [SECURITY.md](SECURITY.md) and report privately. Never open a public issue for a vulnerability.
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/branding/divider-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/branding/divider-light.svg">
-  <img alt="" src="assets/branding/divider-dark.svg" width="100%" height="32">
+  <img alt="" width="100%" src="assets/branding/divider-dark.svg">
 </picture>
 
-<sub>SONQIRA is proprietary commercial software. &copy; SONQIRA. All rights reserved.<br>
-License terms will be published with the first release.</sub>
+<sub>SONQIRA is proprietary software. &copy; 2026 SONQIRA. All rights reserved.</sub>
 
 </div>

@@ -1,6 +1,6 @@
 # Support
 
-SONQIRA is currently in pre-launch.
+SONQIRA is coming soon.
 
 - Website: [sonqira.com](https://sonqira.com)
 - Email: [info@sonqira.com](mailto:info@sonqira.com)

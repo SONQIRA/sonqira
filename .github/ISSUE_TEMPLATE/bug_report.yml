@@ -6,14 +6,14 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for the report. Please do not include passwords, API keys,
+        Please do not include passwords, API keys,
         recordings or other private data. Report security issues privately
         as described in SECURITY.md.
   - type: input
     id: version
     attributes:
       label: SONQIRA version
-      placeholder: e.g. 1.0.0
+      placeholder: Shown in the app
     validations:
       required: true
   - type: input
