@@ -1,12 +1,10 @@
 <div align="center">
 
-<a href="https://sonqira.com">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banners/hero-light.svg">
   <img alt="SONQIRA. Real-time intelligence for every conversation." width="100%" src="assets/banners/hero-dark.svg">
 </picture>
-</a>
 
 <br>
 
@@ -109,7 +107,7 @@ SONQIRA is **coming soon** and has not been publicly released. There is nothing 
 
 ## Support and security
 
-- **Questions:** [SUPPORT.md](SUPPORT.md) or [info@sonqira.com](mailto:info@sonqira.com)
+- **Questions:** [SUPPORT.md](SUPPORT.md) or [support@sonqira.com](mailto:support@sonqira.com)
 - **Security reports:** follow [SECURITY.md](SECURITY.md) and report privately. Never open a public issue for a vulnerability.
 
 <div align="center">

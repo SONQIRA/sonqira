@@ -6,6 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
+        SONQIRA has not been released yet, so reports can only be handled once a public version is available.
         Please do not include passwords, API keys,
         recordings or other private data. Report security issues privately
         as described in SECURITY.md.
