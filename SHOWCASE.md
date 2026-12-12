@@ -8,11 +8,11 @@
 
 # SONQIRA Product Showcase
 
-Seven short visual walkthroughs of SONQIRA, the AI meeting assistant for Windows that transcribes your meetings and lectures live and answers your questions about what was said.
+Five short visual walkthroughs of SONQIRA, the AI meeting assistant for Windows that transcribes your meetings and lectures live and answers your questions about what was said.
 
 <sub><em>Stylised product visualisations built from reconstructed interface components with illustrative sample data; not unedited screen recordings. SONQIRA is coming soon for Windows 11; AI features require a Pro plan or Launch Pass.</em></sub>
 
-<sub>This page contains animations (about 23 MB in total) and may take a moment to load.</sub>
+<sub>This page contains animations (about 18 MB in total) and may take a moment to load.</sub>
 
 </div>
 
@@ -24,7 +24,7 @@ Seven short visual walkthroughs of SONQIRA, the AI meeting assistant for Windows
 
 <img src="assets/animations/01-meet-sonqira.gif" alt="Animated overview of SONQIRA showing recording, a live transcript and an in-meeting assistant." width="100%">
 
-A stylised overview of SONQIRA for Windows 11: recording, live transcript and an in-meeting assistant, shown with illustrative sample data.
+A stylised overview of SONQIRA for Windows 11: recording, live transcript and an in-meeting assistant, shown with illustrative sample data. AI features require Pro or Launch Pass.
 
 </div>
 
@@ -78,53 +78,13 @@ Illustrative example of asking a question and receiving an AI answer drawn from 
 
 ---
 
-## From Audio to Answers
-
-<div align="center">
-
-<img src="assets/animations/04-from-audio-to-answers.gif" alt="Animated session view with a transcript, an AI-generated summary and action items." width="100%">
-
-Illustrative session view: transcript, AI-generated summary and action items from a sample meeting. AI features require Pro or Launch Pass.
-
-</div>
-
-<details>
-<summary>Still image</summary>
-<br>
-<img src="assets/screenshots/04-from-audio-to-answers-poster.png" alt="Still frame: animated session view with a transcript, an AI-generated summary and action items." width="480">
-</details>
-
-[Back to README](README.md)
-
----
-
-## Your AI Workspace
-
-<div align="center">
-
-<img src="assets/animations/05-your-ai-workspace.gif" alt="Animated tour of the SONQIRA workspace: home, sessions and calendar." width="100%">
-
-Illustrative tour of the SONQIRA workspace: home, sessions and calendar, using sample data.
-
-</div>
-
-<details>
-<summary>Still image</summary>
-<br>
-<img src="assets/screenshots/05-your-ai-workspace-poster.png" alt="Still frame: animated tour of the SONQIRA workspace: home, sessions and calendar." width="480">
-</details>
-
-[Back to README](README.md)
-
----
-
 ## Intelligence Without Distraction
 
 <div align="center">
 
 <img src="assets/animations/06-intelligence-without-distraction.gif" alt="Animated concept of a compact floating panel that stays out of the way until needed." width="100%">
 
-Illustrative concept of a compact floating panel that stays out of the way until you ask for help.
+Illustrative concept of a compact floating panel that stays out of the way until you ask for help. AI features require Pro or Launch Pass.
 
 </div>
 

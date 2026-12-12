@@ -48,12 +48,6 @@ Illustrative example of asking a question and receiving an AI answer drawn from 
 
 <br>
 
-### Beyond Language
-
-<img src="assets/animations/07-beyond-language.gif" alt="Animated illustration of live transcripts in English, German and Chinese." width="100%">
-
-Illustrative live transcripts in English, German and Chinese, the three languages SONQIRA supports for speech recognition.
-
 <sub><em>Stylised product visualisations built from reconstructed interface components with illustrative sample data; not unedited screen recordings. SONQIRA is coming soon for Windows 11; AI features require a Pro plan or Launch Pass.</em></sub>
 
 </div>
@@ -125,7 +119,7 @@ Illustrative live transcripts in English, German and Chinese, the three language
 
 <br>
 
-**[See the full product showcase](SHOWCASE.md)** &nbsp;·&nbsp; seven short visual walkthroughs.
+**[See the full product showcase](SHOWCASE.md)** &nbsp;·&nbsp; more short visual walkthroughs, each with a still image.
 
 <br>
 
